@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رسالة إلى مَلَك ✨</title>
+<style>
+:root{--pink:#ff6fae;--purple:#9b7bff;--ink:#fff8fc}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#57346e 0,transparent 32%),radial-gradient(circle at 85% 75%,#5a285b 0,transparent 35%),linear-gradient(135deg,#140f2b,#241438 55%,#10172f);overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;color:#fff;opacity:.6;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{50%{opacity:.15;transform:scale(.65)}}
+.wrap{position:relative;z-index:1;max-width:760px;margin:auto;padding:34px 18px 60px}
+.card{background:#ffffff12;border:1px solid #ffffff30;backdrop-filter:blur(14px);border-radius:28px;padding:30px 22px;text-align:center;box-shadow:0 18px 70px #0005}
+h1{font-size:clamp(2rem,7vw,3.5rem);margin:8px 0;color:#ffd5e8;text-shadow:0 0 24px #ff6fae88}
+h2{color:#ffe0ef}
+p{line-height:1.9;color:#f8eaf4}
+.eyebrow{letter-spacing:2px;color:#e8c9ff;font-size:.9rem}
+input{width:min(100%,280px);padding:14px;border:1px solid #ffffff55;border-radius:14px;background:#170f2dcc;color:white;text-align:center;font-size:1.1rem;outline:none}
+button{border:0;border-radius:14px;padding:13px 22px;margin:8px;background:linear-gradient(100deg,var(--pink),var(--purple));color:white;font-size:1rem;font-weight:bold;cursor:pointer;box-shadow:0 8px 24px #d45caa44;transition:.2s}
+button:hover{transform:translateY(-2px) scale(1.02)}
+#error{color:#ffb6c9;min-height:24px}
+#gift{display:none;animation:appear .8s ease}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.heart{font-size:3.4rem;display:inline-block;animation:beat 1.2s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.2)}30%{transform:scale(1)}45%{transform:scale(1.12)}}
+.message{font-size:1.12rem;max-width:590px;margin:18px auto}
+.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0}
+.unit{min-width:75px;padding:12px 10px;border-radius:16px;background:#ffffff14;border:1px solid #ffffff26}
+.unit b{display:block;font-size:1.7rem;color:#ffd0e5}
+.unit small{color:#e9d8f1}
+.note{font-size:.86rem;color:#d9c8e6}
+.hidden{display:none}
+footer{padding-top:20px;color:#cbbbd8;font-size:.85rem}
+.spark{position:fixed;z-index:5;pointer-events:none;animation:fall 2.8s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:0}}
+.tag{display:inline-block;padding:7px 13px;border:1px solid #ffffff35;border-radius:99px;color:#f8d9ed;background:#ffffff0d;font-size:.85rem;margin:5px}
+.divider{width:74px;height:2px;margin:24px auto;background:linear-gradient(90deg,transparent,#ff9fc9,transparent)}
+.quote{font-size:1.2rem;color:#ffe1ef;font-weight:bold;line-height:2}
+.pulse-btn{animation:softPulse 2s infinite}
+@keyframes softPulse{50%{box-shadow:0 0 0 9px #ff83bd12,0 8px 24px #d45caa44}}
+#gift .card{box-shadow:none}
+@media(max-width:480px){.card{padding:25px 16px}.message{font-size:1rem}.countdown{gap:6px}.unit{min-width:67px}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main class="wrap">
+<section class="card" id="lock">
+  <div class="eyebrow">✦ A LITTLE NEW YEAR SURPRISE · 2027 ✦</div>
+  <div class="heart">💗</div>
+  <h1>مفاجأة ليكي يا مَلَك</h1>
+  <p>في رسالة صغيرة مستنياكي هنا…<br>بس الأول دخّلي كلمة السر ✨</p>
+  <input id="password" type="password" placeholder="كلمة السر" autocomplete="off">
+  <br><button onclick="unlock()">افتحي رسالتك 💌</button>
+  <div id="error" aria-live="polite"></div>
+  <div class="note">تلميح: السنة اللي جاية 😉</div>
+</section>
+
+<section class="card" id="gift">
+  <div class="eyebrow">✧ TO MY DEAR MALAK ✧</div>
+  <div class="heart">💖</div>
+  <h1>كل سنة وإنتِ طيبة يا مَلَك</h1>
+  <p class="message">
+    قبل ما سنة 2027 تبدأ، حبيت أقولك إن وجودك فارق معايا بجد.
+    أنا متمسك باللي بينا، وبقدّر كل لحظة حلوة وكل ذكرى جمعتنا.
+    أتمنى السنة الجديدة تكون مليانة راحة وفرحة ونجاحات ليكي،
+    ونفضل دايمًا نختار إننا نفهم بعض ونكون سند لبعض. ❤️
+  </p>
+  <div class="divider"></div>
+  <div>
+    <span class="tag">ضحكتك 😊</span>
+    <span class="tag">راحة بالك 🌷</span>
+    <span class="tag">نجاحك ✨</span>
+    <span class="tag">أحلامك ⭐</span>
+  </div>
+  <p class="quote">أمنيتي ليكي في 2027:<br>تفضلي مبسوطة، مطمّنة، وتحققي كل اللي نفسك فيه.</p>
+  <div class="divider"></div>
+  <div class="heart" style="font-size:2.2rem;margin-top:10px">💘</div>
+  <h2>وبالمناسبة… بحبك يا احلى مَلَك ❤️</h2>
+  <p class="message">بحب ضحكتك، ووجودك، والتفاصيل الصغيرة اللي بتخلّي يومي أحلى. ويا رب أفضل أكون سبب في ابتسامة على وشك، وأفضل أختارك كل يوم من قلبي. بحبك بحجم كل الكلام الحلو اللي مش عارف أقوله. 💗</p>
+
+  <div class="card" style="margin:26px 0;padding:24px 16px;background:#ffffff0d">
+    <div class="eyebrow">✦ A QUESTION FOR US ✦</div>
+    <h2>طب يا مَلَك… 2027 لينا سوا؟ 🙈❤️</h2>
+    <p>نبدأ سنة جديدة وإحنا بنحاول، ونفهم بعض أكتر، ونصنع ذكريات حلوة سوا؟</p>
+    <button class="pulse-btn" onclick="answerYes()">أيوه، بإذن الله ❤️</button>
+    <button onclick="answerMaybe()" style="background:linear-gradient(100deg,#756b91,#9a8ab7)">خلّينا نشوف الأيام 🌷</button>
+    <p id="answer" class="message" aria-live="polite"></p>
+  </div>
+
+  <button onclick="showSecret()">اضغطي هنا… فيه حاجة كمان 🌷</button>
+  <p id="secret" class="message hidden">مش محتاج بداية سنة جديدة عشان أقولك إنك غالية عندي… بس حبيت أخلي أول مفاجأة في 2027 مخصوص ليكي. بحبك يا مَلَووووكه. 💗</p>
+  <h2>العد التنازلي لـ 2027 🎆</h2>
+  <div class="countdown" aria-label="الوقت المتبقي للعام الجديد">
+    <div class="unit"><b id="days">--</b><small>يوم</small></div>
+    <div class="unit"><b id="hours">--</b><small>ساعة</small></div>
+    <div class="unit"><b id="minutes">--</b><small>دقيقة</small></div>
+    <div class="unit"><b id="seconds">--</b><small>ثانية</small></div>
+  </div>
+  <button onclick="celebrate()">احتفلي بالسنة الجديدة 🎉</button>
+  <div class="divider"></div>
+  <p class="quote">"مش عايز أوعدك إن كل الأيام هتكون مثالية…<br>بس أوعدك إني أحاول أخلي وجودي في حياتك حاجة حلوة."</p>
+  <p class="note">من شخص بيتمنالك كل الخير، في 2027 وكل سنة. 💗</p>
+  <footer>اتعملت مخصوص ليكي يا مَلَوكتي😘 · 2027 ✨</footer>
+</section>
+</main>
+<script>
+// غيّر كلمة السر من هنا:
+const PASSWORD = "2027";
+
+function unlock(){
+  const value=document.getElementById("password").value;
+  if(value===PASSWORD){
+    document.getElementById("lock").style.display="none";
+    document.getElementById("gift").style.display="block";
+    celebrate();
+  }else{
+    document.getElementById("error").textContent="مش هي دي كلمة السر… جرّبي تاني 💕";
+  }
+}
+document.getElementById("password").addEventListener("keydown",e=>{if(e.key==="Enter")unlock()});
+function showSecret(){document.getElementById("secret").classList.remove("hidden");}
+function answerYes(){
+  document.getElementById("answer").textContent =
+    "يا رب تكون سنة مليانة حب وراحة وضحك وذكريات حلوة لينا… بحبك يا مَلَك ❤️✨";
+  celebrate();
+}
+function answerMaybe(){
+  document.getElementById("answer").textContent =
+    "خدي وقتك يا مَلَك… أهم حاجة نكون صريحين مع بعض، ونختار اللي يريح قلبينا. 🌷";
+}
+function updateCountdown(){
+  const target=new Date("2027-01-01T00:00:00+02:00").getTime();
+  let diff=Math.max(0,target-Date.now());
+  const d=Math.floor(diff/86400000); diff%=86400000;
+  const h=Math.floor(diff/3600000); diff%=3600000;
+  const m=Math.floor(diff/60000); const s=Math.floor((diff%60000)/1000);
+  document.getElementById("days").textContent=d;
+  document.getElementById("hours").textContent=h;
+  document.getElementById("minutes").textContent=m;
+  document.getElementById("seconds").textContent=s;
+}
+setInterval(updateCountdown,1000);updateCountdown();
+function celebrate(){
+  const symbols=["💖","✨","🌸","💕","🎉","⭐","😘","😍"];
+  for(let i=0;i<38;i++){
+    const el=document.createElement("span");el.className="spark";
+    el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    el.style.left=Math.random()*100+"vw";el.style.top="-30px";
+    el.style.fontSize=(16+Math.random()*22)+"px";
+    el.style.animationDuration=(2+Math.random()*2)+"s";
+    document.body.appendChild(el);setTimeout(()=>el.remove(),4200);
+  }
+}
+const stars=document.getElementById("stars");
+for(let i=0;i<65;i++){
+  const el=document.createElement("span");el.className="star";el.textContent="✦";
+  el.style.left=Math.random()*100+"%";el.style.top=Math.random()*100+"%";
+  el.style.fontSize=(7+Math.random()*13)+"px";el.style.animationDelay=Math.random()*3+"s";
+  stars.appendChild(el);
+}
+</script>
+</body>
+</html>
